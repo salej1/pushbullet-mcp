@@ -1,0 +1,6 @@
+{
+  "name": "pushbullet-api-connector-prototype",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" }
+}
